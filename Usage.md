@@ -3,6 +3,7 @@
 ##### supported features
 * **/remind help**
 * **/remind list**
+* **/remind clear**
 * **/remind version**
 * **/remind [who] [what] in [# (seconds|minutes|hours|days|weeks|months|years)]**
   * `/remind me Do the dishes in 1 day`
