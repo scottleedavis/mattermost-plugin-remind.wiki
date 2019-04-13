@@ -22,7 +22,7 @@
   * `/remind me Smile tomorrow`
   * `/remind me to update the team meeting agenda on Mondays`
   * `/remind @sam to book meeting room tomorrow at 4pm`
-* **/remind [who] [what] every (other) [monday-sunday|month&day|MM/DD] (at) [time]**
+* **/remind [who] [what] every (other) [monday-sunday|month&day|m/d/y|d.m.y] (at) [time]**
   * `/remind me to schedule annual reviews every January 25`
   * `/remind ~design Design critique meeting every Thursday at 12:30`
   * `/remind me Physiotherapy after work every other Wednesday`
