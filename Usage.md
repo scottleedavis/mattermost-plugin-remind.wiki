@@ -12,7 +12,7 @@
   * `/remind me Pickup kids at 4:30pm`
   * `/remind me to attend the team meeting at 11:00 every Tuesday`
   * `/remind me to drink water at 3pm every day`
-* **/remind [who] [what] (on) [(Monday-Sunday|Month&Day|MM/DD/YYYY|MM/DD)] (at) [time]**
+* **/remind [who] [what] (on) [(monday-sunday|month&day|m/d/y|d.m.y)] (at) [time]**
   * `/remind me Go to movies on Friday`
   * `/remind ~management Send annual salary review report on December 15`
   * `/remind me Mow the lawn on 7th`
@@ -22,7 +22,7 @@
   * `/remind me Smile tomorrow`
   * `/remind me to update the team meeting agenda on Mondays`
   * `/remind @sam to book meeting room tomorrow at 4pm`
-* **/remind [who] [what] every (other) [Monday-Sunday|Month&Day|MM/DD] (at) [time]**
+* **/remind [who] [what] every (other) [monday-sunday|month&day|MM/DD] (at) [time]**
   * `/remind me to schedule annual reviews every January 25`
   * `/remind ~design Design critique meeting every Thursday at 12:30`
   * `/remind me Physiotherapy after work every other Wednesday`
