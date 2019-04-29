@@ -1,8 +1,9 @@
 ### usage
 
 ##### supported features
-* **/remind help**
-* **/remind list**
+* **/remind** - opens up an interactive dialog to schedule a reminder
+* **/remind help** - displays help examples
+* **/remind list** - displays a list of reminders
 * **/remind [who] [what] in [# (seconds|minutes|hours|days|weeks|months|years)]**
   * `/remind me Do the dishes in 1 day`
   * `/remind @jessica about the interview in three hours`
