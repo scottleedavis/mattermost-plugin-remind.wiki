@@ -1,7 +1,7 @@
 ### usage
 
 ##### supported features
-* **/remind** - opens up an interactive dialog to schedule a reminder
+* **/remind** - opens up an [interactive dialog](https://docs.mattermost.com/developer/interactive-dialogs.html) to schedule a reminder
 * **/remind help** - displays help examples
 * **/remind list** - displays a list of reminders
 * **/remind [who] [what] in [# (seconds|minutes|hours|days|weeks|months|years)]**
